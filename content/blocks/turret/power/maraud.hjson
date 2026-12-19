@@ -35,8 +35,9 @@ shootY: 0
 hasShadow: false
 customShadow: true
 category: turret
-reload: 95
+reload: 180
 shake: 0.65
+alwaysShooting: true
 
 shoot:{
 shots: 2
@@ -73,6 +74,7 @@ instantDisappear: true
 despawnHit: true
 splashDamage: 25
 splashDamageRadius: 150
+splashDamagePierce: true
 status: exposed
 statusDuration: 300
 ammoMultiplier: 1
@@ -82,10 +84,5 @@ elevation: 0
 drawer: [
 {
 type: DrawRegion
-}
-{
-type: DrawGlowRegion
-suffix: "-glow"
-color: 77D577FF
 }
 ]
