@@ -1,7 +1,7 @@
 type: PowerTurret
-size: 3
+size: 4
 outlineRadius: 0
-range: 150
+range: 200
 
 name: Maraud
 health: 1500
@@ -47,7 +47,7 @@ shotDelay: 0
 shootEffect: {
 type: WaveEffect
 sizeFrom: 16
-sizeTo: 150
+sizeTo: 200
 strokeFrom: 3
 colorFrom: 63eb63
 colorTo: 63eb6300
@@ -77,6 +77,8 @@ splashDamageRadius: 150
 splashDamagePierce: true
 status: exposed
 statusDuration: 300
+hitEffect: none
+despawnEffect: none
 ammoMultiplier: 1
 }
 
