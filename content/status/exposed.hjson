@@ -5,6 +5,7 @@ The stealth unit becomes exposed
 making it's stealth nearly ineffective
 "
 
+parentizeEffect: true
 color: CBD97F
 applyEffect: [
 {
