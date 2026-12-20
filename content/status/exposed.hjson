@@ -6,6 +6,7 @@ making it's stealth nearly ineffective
 "
 
 parentizeEffect: true
+effectChance: 1
 color: CBD97F
 applyEffect: [
 {
