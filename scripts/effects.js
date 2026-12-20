@@ -313,6 +313,7 @@ Vars.content.unit("gr-obitus").abilities.get(0).activeEffect = shieldLightning;
     
 Vars.content.block("gr-mend-pylon").effect = reverseSpark.wrap(Vars.content.block("gr-mend-pylon").baseColor)
 Vars.content.statusEffect("gr-torrid").effect = radiance;
+Vars.content.statusEffect("gr-exposed").effect = targetPointEffect;
     
 } catch(e){
 log(e)
