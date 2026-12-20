@@ -7,13 +7,6 @@ const units = [
 Events.on(ClientLoadEvent, () => {
 try {
 
-const exposed = Vars.content.statusEffect("gr-exposed")
-let effect = new MultiEffect(exposed.effect, effects.targetPointEffect);  
-exposed.effect = effect;
-
-let applyEffect = new MultiEffect(exposed.effect, effects.targetPointEffect);
-exposed.applyEffect = applyEffect;
-  
 for (let i = 0; i < units.length; i++){
 
 const unit = Vars.content.unit(units[i]);
